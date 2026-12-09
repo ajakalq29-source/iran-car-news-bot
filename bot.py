@@ -139,7 +139,7 @@ def main():
             f"📌 <b>{html.escape(item['category'])}</b>\n\n"
             f"<b>{title}</b>\n\n"
             f"{summary}\n\n"
-            f"🔗 <a href=\"{link}\">مشاهده منبع خبر</a>\n"
+            
             "━━━━━━━━━━━━━━\n"
             "📢 @IranCarNews24"
         )
