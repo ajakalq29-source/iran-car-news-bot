@@ -1,7 +1,7 @@
 
 name: Iran Car News Bot
 
-on:
+"on":
   workflow_dispatch:
   schedule:
     - cron: "*/30 * * * *"
